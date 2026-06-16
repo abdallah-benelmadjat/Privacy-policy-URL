@@ -40,6 +40,4 @@ We may update this Privacy Policy periodically to reflect changes in our practic
 ## 8. Contact Us
 If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your data, please contact the **Connected Systems Institute**:
 
-*   **Website:** [Insert Website URL]
-*   **Email:** [Insert Contact Email]
-*   **Address:** [Insert Office Address]
+*   **Email:** benelma2@uwm.edu
